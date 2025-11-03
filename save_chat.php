@@ -20,6 +20,7 @@ if($user && $ai){
 } else {
     echo json_encode(["status"=>"error","message"=>"Missing data"]);
 }
-//hello
+//php
 $conn->close();
 ?>
+
