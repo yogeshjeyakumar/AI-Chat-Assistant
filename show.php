@@ -19,7 +19,7 @@ if ($result->num_rows > 0) {
 
 $conn->close();
 
-// JSON output
+// JSON output test
 header('Content-Type: application/json');
 echo json_encode($data);
 ?>
